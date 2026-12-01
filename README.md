@@ -1,1 +1,1 @@
-Agentic_AI_and_GenAIREADME.md
+Agentic_AI_and_GenAIREADME
